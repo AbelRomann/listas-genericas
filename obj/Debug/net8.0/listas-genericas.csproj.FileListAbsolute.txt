@@ -1,0 +1,14 @@
+C:\Users\abelr\OneDrive\Escritorio\listas-genericas\obj\Debug\net8.0\listas-genericas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\abelr\OneDrive\Escritorio\listas-genericas\obj\Debug\net8.0\listas-genericas.AssemblyInfoInputs.cache
+C:\Users\abelr\OneDrive\Escritorio\listas-genericas\obj\Debug\net8.0\listas-genericas.AssemblyInfo.cs
+C:\Users\abelr\OneDrive\Escritorio\listas-genericas\obj\Debug\net8.0\listas-genericas.csproj.CoreCompileInputs.cache
+C:\Users\abelr\OneDrive\Escritorio\listas-genericas\bin\Debug\net8.0\listas-genericas.exe
+C:\Users\abelr\OneDrive\Escritorio\listas-genericas\bin\Debug\net8.0\listas-genericas.deps.json
+C:\Users\abelr\OneDrive\Escritorio\listas-genericas\bin\Debug\net8.0\listas-genericas.runtimeconfig.json
+C:\Users\abelr\OneDrive\Escritorio\listas-genericas\bin\Debug\net8.0\listas-genericas.dll
+C:\Users\abelr\OneDrive\Escritorio\listas-genericas\bin\Debug\net8.0\listas-genericas.pdb
+C:\Users\abelr\OneDrive\Escritorio\listas-genericas\obj\Debug\net8.0\listas-genericas.dll
+C:\Users\abelr\OneDrive\Escritorio\listas-genericas\obj\Debug\net8.0\refint\listas-genericas.dll
+C:\Users\abelr\OneDrive\Escritorio\listas-genericas\obj\Debug\net8.0\listas-genericas.pdb
+C:\Users\abelr\OneDrive\Escritorio\listas-genericas\obj\Debug\net8.0\listas-genericas.genruntimeconfig.cache
+C:\Users\abelr\OneDrive\Escritorio\listas-genericas\obj\Debug\net8.0\ref\listas-genericas.dll
